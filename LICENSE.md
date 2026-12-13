@@ -6,7 +6,7 @@ This repository contains two kinds of material, under two different terms.
 
 ## 1. Papers and theory documents
 
-All papers, theory documents, figures and other written material in this repository (including everything in the `papers/` folder) are licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.
+All papers, theory documents, figures and other written material in this repository (including the essay PDF, the-fork-in-the-road.pdf) are licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.
 
 You are free to copy and share the material in any medium or format, under these terms:
 
