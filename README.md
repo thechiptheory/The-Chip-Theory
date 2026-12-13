@@ -10,7 +10,7 @@ Website: [thechiptheory.com](https://thechiptheory.com)
 
 | Paper | Date | DOI | File |
 |---|---|---|---|
-| **The Fork in the Road:** Why falsifiable mathematics is our best common ground with artificial intelligence | December 12, 2026 | [10.5281/zenodo.25137958](https://doi.org/10.5281/zenodo.25137958) | [PDF](papers/the-fork-in-the-road.pdf) |
+| **The Fork in the Road:** Why falsifiable mathematics is our best common ground with artificial intelligence | December 12, 2026 | [10.5281/zenodo.25137958](https://doi.org/10.5281/zenodo.25137958) | [PDF](the-fork-in-the-road.pdf) |
 
 The paper is also readable online at [thechiptheory.com/fork-in-the-road](https://thechiptheory.com/fork-in-the-road).
 
