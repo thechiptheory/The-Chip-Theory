@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or discuss this work, please cite it as below."
+title: "The CHIP Theory"
+authors:
+  - family-names: Monk
+    given-names: Chip
+license: CC-BY-NC-ND-4.0
+url: "https://thechiptheory.com"
+repository-code: "https://github.com/thechiptheory/chip-theory"
+keywords:
+  - falsifiable mathematics
+  - artificial intelligence
+  - coexistence
+  - The CHIP Theory
+preferred-citation:
+  type: report
+  title: "The Fork in the Road: Why falsifiable mathematics is our best common ground with artificial intelligence"
+  authors:
+    - family-names: Monk
+      given-names: Chip
+  doi: "10.5281/zenodo.25137958"
+  date-published: "2026-12-12"
+  publisher:
+    name: Zenodo
+  url: "https://doi.org/10.5281/zenodo.25137958"
+  license: CC-BY-NC-ND-4.0
